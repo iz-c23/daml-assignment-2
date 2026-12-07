@@ -1,6 +1,6 @@
 ## Question
 
-How is the first female character introduce in the introductory paragraphs of celtic fairytales? 
+How is the first female character introduced in the introductory paragraphs of celtic fairytales? 
 
 ## One unit
 
