@@ -26,3 +26,5 @@ If the first sentence contains all three then choose the one which first occurs,
 Female characters do not necessarily need to be human - animal or other categories of being are still acceptable.
 
 Mentioning of women in passing, such as "your mother'd be appalled" do not count as female characters in the story, however, mentioning for example, "Harvey's wife passed the previous year" is relevant and acceptable.
+
+If the character is referred to as girl or maiden or old woman it is considered a description.
