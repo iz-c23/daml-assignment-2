@@ -37,5 +37,5 @@ In the main annotation project the revised guidelines were easier to apply. Givi
 
 ## Assistance
 
-Thank you to my classmate Erin Leung who helped annotate my data in the pilot round. I used ChatGPT to help me with understanding and adapting the coding for scraping and for troubleshooting. I also used it to help me draft the initial guidelines-v1.
+Thank you to my classmate Erin Leung who helped annotate my data in the pilot round. I used ChatGPT to help me with understanding and adapting the coding for scraping and for troubleshooting. I also used it to help me draft the initial guidelines-v1 and helped me to understand which permissions I had.
 
